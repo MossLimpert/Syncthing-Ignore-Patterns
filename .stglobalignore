@@ -1,8 +1,7 @@
-// ╔═══════════════════════════════════╗
-// ║ CHECK IT AGAIN BEFORE YOU USE IT! ║
-// ╚═══════════════════════════════════╝
-// .stglobalignore
-
+// ╔══════════════════════════════════════╗
+// ║ Directory-specific files/directories ║
+// ╚══════════════════════════════════════╝
+// [ include directory-specific stuff here ]
 
 // ╔══════════════════════════════════╗
 // ║ Operating system generated files ║
@@ -25,7 +24,7 @@
 // ┌──────────────────┐
 // │ GNU/Linux & UN*X │
 // └──────────────────┘
-(?d).directory
+// (?d).directory
 (?d).Trash-*
 
 // ┌───────────────────┐
@@ -37,61 +36,39 @@
 (?d)$RECYCLE.BIN
 (?d)System Volume Information
 
-// ┌──────────┐
-// │ QNAP QTS │
-// └──────────┘
-(?d).AppleDB
-(?d).@_thumb
-(?d).@__thumb
-
-// ┌──────────────┐
-// │ Synology DSM │
-// └──────────────┘
-(?d)@eaDir
-
 
 // ╔═════════════════════════════╗
 // ║ Application generated files ║
 // ╚═════════════════════════════╝
-// ┌─────────────────┐
-// │ Adobe Lightroom │
-// └─────────────────┘
-*Previews.lrdata root-pixels.db
-
-// ┌─────────┐
-// │ Dropbox │
-// └─────────┘
-.dropbox
-.dropbox.attr
-
 // ┌────────────────────────┐
 // │ Firefox & Chrom(ium│e) │
 // └────────────────────────┘
 *.part
 *.crdownload
 
-// ┌──────────────────┐
-// │ Microsoft Office │
-// └──────────────────┘
-~*
+// ┌─────┐
+// │ Git │
+// └─────┘
+.git
 
-// ┌───────────────────────────┐
-// │ Parallels Desktop for Mac │
-// └───────────────────────────┘
-.parallels-vm-directory
+// ┌──────────┐
+// │ Obsidian │
+// └──────────┘
+// most important ones. these keeps track of your open panes and files in the app
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+// Metadata Extractor generates these automatically, so you shouldn't sync them
+.obsidian/plugins/metadata-extractor/allExceptMd.json
+.obsidian/plugins/metadata-extractor/metadata.json
+.obsidian/plugins/metadata-extractor/tags.json
 
-// ┌──────────────┐
-// │ Resilio Sync │
-// └──────────────┘
-.sync
-*.bts
-*.!Sync
-.SyncID
-.SyncIgnore
-.SyncArchive
-*.SyncPart
-*.SyncTemp
-*.SyncOld
+// ┌────────┐
+// │ Zotero │
+// └────────┘
+zotero.sqlite
+better-bibtex.sqlite
+zotero.sqlite-journal
+
 
 // ┌────────────────────────────┐
 // │ Temporary and backup files │
@@ -109,7 +86,3 @@
 .*.swp
 *~
 
-// ┌─────┐
-// │ Vim │
-// └─────┘
-*.*.sw[a-p]
